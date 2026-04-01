@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang trại MILKWAY</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Times New Roman";
+  background: #f7f5f2;
+}
+
+/* Khung */
+.container {
+  width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Header */
+header {
+  position: relative;
+  background: #3e2c1c;
+  text-align: center;
+  padding: 40px;
+  color: white;
+  border-radius: 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Menu */
+.menu {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+  border-left: 5px solid #3e2c1c;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  background: #f1ede7;
+}
+
+/* Tiêu đề card */
+.card-title {
+  font-weight: bold;
+  color: #3e2c1c;
+}
+
+/* Mô tả */
+.card-desc {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  color: #777;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <h1>TRANG TRẠI MILKWAY</h1>
+  <p>Chăn nuôi thông minh – Ứng dụng trí tuệ nhân tạo</p>
+</header>
+
+<div class="menu">
+
+  <div class="card" onclick="openPage('infor')">
+    <div class="card-title">Thông tin trang trại</div>
+    <div class="card-desc">Giới thiệu mô hình chăn nuôi và hoạt động</div>
+  </div>
+
+  <div class="card" onclick="openPage('ai')">
+    <div class="card-title">Kiểm tra chất lượng sữa bằng AI</div>
+    <div class="card-desc">Sử dụng camera và AI để phân tích chất lượng sữa</div>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2026 MilkWay Farm
+</div>
+
+</div>
+
+<script>
+function openPage(page) {
+  window.location.href = page + ".html";
+}
+</script>
+
+</body>
+</html>
